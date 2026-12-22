@@ -1,0 +1,18 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: "**/*.md"
+
+python:
+  - changed-files:
+      - any-glob-to-any-file: "**/*.py"
+
+testing:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/test_*.py"
+          - "**/*_test.py"
+          - "tests/**"
+
+ci-cd:
+  - changed-files:
+      - any-glob-to-any-file: ".github/workflows/**"
